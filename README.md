@@ -9,6 +9,8 @@
 > Polyalphabetic substitution cipher — web interface with step-by-step trace.  
 > Original algorithm designed in Java (Information Security course), rewritten in Python.
 
+![PolySubCipher — 2-key alternating substitution cipher with key schedule and trace](docs/screenshot.png)
+
 ---
 
 ## Cipher Mechanics
